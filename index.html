@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    body{
+        margin: 0%;
+        padding: 0%;
+        box-sizing: border-box;
+    }
+    .container{
+        display: flex;
+        flex-direction: row;
+    }
+    .left{
+        width: 550px;
+        height: 700px;
+    }
+    .img{
+        width: 150px;
+        height: 60px;
+    }
+    .imagg{
+        width: 100px;
+        height: 50px;
+    }
+    .top{
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+    .search{
+        width: 480px;
+        height: 30px;
+        background-color: rgb(215, 215, 215);
+        border: none;
+        color: rgb(117, 117, 117);
+        padding: 20px;
+        border-radius: 40px;
+        margin-left: 10px;
+        margin-top: 15px;
+    }
+    .round{
+        border: 1px solid grey;
+        background-color: white;
+        padding: 8px;
+        border-radius: 40px;
+    }
+    .groups{
+        margin-left: 25px;
+        margin-top: 20px;
+        gap:10px;
+    }
+    .arch{
+        width: 40px;
+        height: 40px;
+    }
+    .arhive{
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        margin-left: 25px;
+        margin-top: 20px;
+        gap: 10px;
+    }
+    .chats{
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        height: 90px;
+        margin-left: 10px;
+    }
+    .avatar{
+        background-color: rgb(184, 184, 184);
+        height: 50px;
+        width: 50px;
+        border-radius: 50%;
+    }
+    .col{
+        display: flex;
+        flex-direction: column;
+        margin-left: 10px;
+        margin-top: -13px;
+    }
+    .ggg{
+        margin-top: -20px;
+    }
+    .ttt{
+        width: 950px;
+        height: 800px;
+    }
+    .imgg{
+        width: 40px;
+        height: 40px;
+    }
+    .row{
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+    }
+    .go{
+        background-color: rgb(255, 255, 255);
+        width: 200px;
+        padding: 10px;
+        border-radius: 20px;
+        display: none;
+        border: 1px solid grey;
+        position: absolute;
+        left: 360px;
+    }
+
+    .go.active{
+        display: block;
+    }
+    
+</style>
+<body>
+    <div class="container">
+        <div class="left">
+        <div class="top">
+            <img class="img" src="logo.png">
+            <img class="imagg" src="smth.png">
+        </div>
+
+        <div class="go">
+            <div class="row">
+                <img class="imgg" src="img-1.png">
+                <span>New group</span>
+            </div>
+            <div class="row">
+                <img class="imgg" src="img-2.png">
+                <span>Starred messages</span>
+            </div>
+            <div class="row">
+                <img class="imgg" src="img-3.png">
+                <span>Select chats</span>
+            </div>
+            <div class="row">
+                <img class="imgg" src="img-4.png">
+                <span>Mark all as read</span>
+            </div>
+            <div class="row">
+                <img class="imgg" src="img-5.png">
+                <span>App lock</span>
+            </div>
+            <div class="row">
+                <img class="imgg" src="img-6.png">
+                <span>Log out</span>
+            </div>
+        </div>
+
+        <input class="search" type="search" placeholder="Search or start  a new chat">
+
+        <div class="groups">
+            <span class="round">All</span>
+            <span class="round">Unread</span>
+            <span class="round">Favourites</span>
+            <span class="round">Groups</span>
+        </div>
+
+        <div class="arhive">
+            <img class="arch" src="archive.png">
+            <span>Archive</span>
+        </div>
+
+        <div class="chats">
+            <div class="avatar"></div>
+            <div class="col">
+                <h4>+7 702 655 4455</h4>
+                <span class="ggg">Hello how are you</span>
+            </div>
+        </div>
+         <div class="chats">
+            <div class="avatar"></div>
+            <div class="col">
+                <h4>+7 702 655 4455</h4>
+                <span class="ggg">Hello how are you</span>
+            </div>
+        </div>
+         <div class="chats">
+            <div class="avatar"></div>
+            <div class="col">
+                <h4>+7 702 655 4455</h4>
+                <span class="ggg">Hello how are you</span>
+            </div>
+        </div>
+         <div class="chats">
+            <div class="avatar"></div>
+            <div class="col">
+                <h4>+7 702 655 4455</h4>
+                <span class="ggg">Hello how are you</span>
+            </div>
+        </div>
+         <div class="chats">
+            <div class="avatar"></div>
+            <div class="col">
+                <h4>+7 702 655 4455</h4>
+                <span class="ggg">Hello how are you</span>
+            </div>
+        </div>
+         <div class="chats">
+            <div class="avatar"></div>
+            <div class="col">
+                <h4>+7 702 655 4455</h4>
+                <span class="ggg">Hello how are you</span>
+            </div>
+        </div>
+        </div>
+        <div class="right">
+            <img class="ttt" src="chatt.png">
+        </div>
+    </div>
+    <script>
+        let items = document.querySelector(".imagg")
+        let biggroup = document.querySelector(".go")
+        items.addEventListener("click", function(){
+            biggroup.classList.toggle("active")
+        });
+    </script>
+</body>
+</html>
